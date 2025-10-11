@@ -1,6 +1,12 @@
+import { Entrees } from "./Entrees.js"
 import { Sales } from "./Sales.js"
+import { Sides } from "./SideDishes.js"
+import { Veggies } from "./Vegetables.js"
 
 export const FoodTruck = async () => {
+    const entreesHTML = await Entrees()
+    const vegetablesHTML = await Veggies()
+    const sidesHTML = await Sides()
     const salesHTML = await Sales()
 
     return `
@@ -8,6 +14,18 @@ export const FoodTruck = async () => {
             <img src="./images/hummus.png" class="logo" />
             <h1 class="title">Laura Kathryn's House of Hummus</h1>
         </header>
+
+        <article class="choices">
+            ${entreesHTML}
+        </article>
+
+        <article class="choices>
+            ${vegetablesHTML}
+        </article>
+
+        <article class="choices>
+            ${sidesHTML}
+        </article>
 
         <article>
             <button id="purchase">Purchase Combo</button>
