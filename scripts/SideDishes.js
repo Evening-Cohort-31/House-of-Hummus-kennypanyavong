@@ -13,7 +13,7 @@ export const Sides = async () => {
     const allSides = await response.json()
 
     let html = `
-                <div class="sides-options-list">
+                <div class="side-options-list">
                     <section class="choices__sides options">
                         <h2>Sides</h2>
     `

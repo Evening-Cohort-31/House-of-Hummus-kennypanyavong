@@ -14,7 +14,7 @@ export const Entrees = async () => {
 
     let html = `
                 <div class="entree-options-list">
-                    <section class="choices__entrees options"
+                    <section class="choices__entrees options">
                         <h2>Base Dish</h2>
     `
 
