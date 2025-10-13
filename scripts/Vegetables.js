@@ -13,8 +13,8 @@ export const Veggies = async () => {
     const allVegetables = await response.json()
 
     let html = `
-                <div class="vegetables-options-list">
-                    <section class="choices__vegetables options"
+                <div class="vegetable-options-list">
+                    <section class="choices__vegetables options">
                         <h2>Vegetable</h2>
     `
 

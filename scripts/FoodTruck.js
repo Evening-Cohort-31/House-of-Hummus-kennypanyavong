@@ -17,17 +17,20 @@ export const FoodTruck = async () => {
             <h1 class="title">Laura Kathryn's House of Hummus</h1>
         </header>
 
-        <article class="choices">
-            ${entreesHTML}
-        </article>
 
-        <article class="choices>
-            ${vegetablesHTML}
-        </article>
+        <section class="choices-container">
+            <article class="choices">
+                ${entreesHTML}
+            </article>
 
-        <article class="choices>
-            ${sidesHTML}
-        </article>
+            <article class="choices">
+                ${vegetablesHTML}
+            </article>
+
+            <article class="choices">
+                ${sidesHTML}
+            </article>
+        </section>
 
         <article class="purchase-button">
             ${purchaseButton}
